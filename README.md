@@ -9,6 +9,9 @@
   <a href="https://www.agensi.io/skills/security-ioc-triage-ip-domain-hash">
     <img src="https://img.shields.io/badge/Agensi-Live%20Skill-0EA5E9?style=for-the-badge" alt="Agensi Skill">
   </a>
+  <a href="https://www.linkedin.com/in/advait-pathak-725584459/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" alt="LinkedIn">
+  </a>
 </p>
 
 <picture>
